@@ -1,0 +1,11 @@
+numpy
+soundfile
+pyaudiowpatch
+faster-whisper
+pycaw
+comtypes
+transformers
+sentencepiece
+sacremoses
+piper-tts
+pathvalidate

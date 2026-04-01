@@ -1,0 +1,1 @@
+TRANSLATION_MODEL = "Helsinki-NLP/opus-mt-tc-big-en-pt"
